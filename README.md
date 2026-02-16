@@ -52,14 +52,14 @@ Create a requirements.txt:
 requests>=2.28.0
 openai>=1.0.0
 python-dotenv>=0.19.0
-Install with:
+**Install with:
 pip install -r requirements.txt
-How It Works
+**How It Works
 API Ingestion – Pulls structured JSON trial data
 Data Normalization – Extracts and flattens nested fields
 Metric Computation – Calculates phase and sponsor distributions
 AI Analysis – Combines structured data + summaries into a strategic report
-Important Notes
+**Important Notes
 API Costs
 Uses GPT-4o-mini (low-cost model)
 One request per run
